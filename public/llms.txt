@@ -1,0 +1,16 @@
+# HorizonSentry
+
+> HorizonSentry (also written Horizon Sentry) is a US company developing affordable counter-UAS (C-UAS) systems, also called anti-drone or drone defense systems, that find, identify and stop small drones.
+
+All products share one sensor core: a 35 GHz radar, a lidar camera, an optical head and tracking software. Both products are in development; dates are plans.
+
+## Products
+
+- Sentry ID: a drone detection and identification system. A 35 GHz radar finds and tracks small drones, a lidar camera tells drones from birds, and alerts go to base, police or guard screens. Intended for military bases, Border Patrol, police, corrections and private security. Planned for sale in 2028.
+- HS30kW: a laser drone defense system that adds a 30 kW laser to the Sentry ID sensor core, with battery and generator, on a single sled that moves between vehicles or sits on a fixed pad. Intended for Army air defense and Air Force bases, and also offered as turnkey base defense by subscription. Target price $2.5M per system. First deliveries planned for 2029.
+- Sentry Compact and Sentry Pack: concepts for portable and personal drone defense, planned after 2030.
+
+## Links
+
+- [Website](https://horizonsentry.com/): products, investor information and FAQ
+- Contact: contact@horizonsentry.com
